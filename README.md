@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Anurag Kumar Prajapati | Cinematic Portfolio
 
-## Getting Started
+A high-end, dark-luxury cinematic portfolio built with **Next.js 15**, **Framer Motion**, and **Tailwind CSS 4**. This project features a scroll-linked canvas animation, horizontal scrolling project gallery, and real-time LeetCode synchronization.
 
-First, run the development server:
+## 🚀 Key Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **Cinematic Scrollytelling**: Custom HTML5 Canvas image sequence scrubbed via scroll progress.
+- **Horizontal Project Gallery**: Smooth horizontal scroll track for showcasing selected works.
+- **Dynamic Skill Marquees**: Infinite scrolling technical stack overview with interactive hover states.
+- **Stacking Skill Cards**: 3D-like stacking interaction for detailed technical categorization.
+- **Live LeetCode Stats**: Real-time integration with LeetCode API to display problem-solving metrics.
+- **Responsive Design**: Fully optimized for mobile, tablet, and desktop experiences.
+- **WhatsApp Integration**: Direct-to-chat contact system for instant networking.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠️ Tech Stack
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Framework**: Next.js 15 (App Router)
+- **Styling**: Tailwind CSS 4
+- **Animations**: Framer Motion
+- **Icons**: Lucide React
+- **Development**: TypeScript
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📦 Getting Started
 
-## Learn More
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/Deathman2005/portfolio.git
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+4. **Build for production**:
+   ```bash
+   npm run build
+   ```
 
-## Deploy on Vercel
+## 📂 Project Structure
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- `src/app`: Next.js App Router pages and global styles.
+- `src/components`: Modular React components (Canvas, Projects, Skills, etc.).
+- `public/sequence`: 75-frame image sequence for the scrollytelling background.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🤝 Contact
+
+- **Name**: Anurag Kumar Prajapati
+- **Email**: [anuragkumar8prajapati@gmail.com](mailto:anuragkumar8prajapati@gmail.com)
+- **LinkedIn**: [anuragkprajapati](https://linkedin.com/in/anuragkprajapati)
+- **GitHub**: [Anuragpraj](https://github.com/Anuragpraj)
+
+---
+
+Handcrafted with precision by Anurag Kumar Prajapati.
